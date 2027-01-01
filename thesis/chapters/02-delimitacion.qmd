@@ -29,7 +29,8 @@ destacados de la M6 que publicaron su código o lo describieron con detalle sufi
 para reimplementarlo; y tres modelos propios, que son un gradient boosting, una
 simulación desde covarianzas y un modelo fundacional de series de tiempo. Los modelos
 propios usan solo precios diarios. No se usan datos fundamentales, noticias ni otras
-fuentes alternativas, salvo las visitas a Wikipedia en la pregunta opcional RQ5.
+fuentes alternativas. La pregunta opcional RQ5, sobre las visitas a Wikipedia, no se
+abordó.
 
 Quedan fuera del alcance operar con dinero real, emitir recomendaciones de inversión y
 buscar la estrategia de mayor rendimiento. Tampoco se modifica la evaluación, el periodo
